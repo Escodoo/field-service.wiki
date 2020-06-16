@@ -10,7 +10,7 @@ Para instalar o Field Service e ter os recursos de mapeamento, é necessário in
 
 Para configurar este módulo, você precisa:
 
-1. Vá para **Serviço de Campo > Dados mestre > Equipamentos ou Manutenção > Equipamentos**
+1. Vá para **Serviço de Campo > Dados Mestre > Equipamentos ou Manutenção > Equipamentos**
 2. Crie ou selecione um equipamento
 3. Especifique o cronograma de manutenção
 
