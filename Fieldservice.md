@@ -82,22 +82,26 @@ Modelos de pedidos permitem criar modelos padrão para seus pedidos.
 4. Defina as instruções de pedido padrão
 
 ## Uso
+
 Para usar este módulo, você precisa:
 
-Adicionar locais de serviço de campo
+### Adicionar locais de serviço de campo
 Locais são os locais específicos em que uma ordem de serviço de campo é executada.
 
-Vá para Serviço de campo> Dados mestre> Locais
-Crie um local
-Adicionar trabalhadores de serviço de campo
+1. Vá para Serviço de Campo > Dados Mestre > Locais
+2. Crie um local
+
+### Adicionar trabalhadores de serviço de campo
+
 Trabalhadores são as pessoas responsáveis ​​por executar uma ordem de serviço de campo. Esses trabalhadores podem ser subcontratados ou funcionários da própria empresa.
 
-Vá para Serviço de campo> Dados mestre> Trabalhadores
-Crie um trabalhador
-Processar Ordens
+1. Vá para Serviço de campo> Dados mestre> Trabalhadores
+2. Crie um trabalhador
+
+### Processar Ordens
 Depois de estabelecer seus dados, você pode começar a processar ordens de serviço de campo.
 
-Vá para Serviço de campo> Painel> Pedidos
-Crie ou selecione um pedido
-Insira detalhes relevantes para o pedido
-Processe a ordem em cada estágio, conforme definido pelos requisitos de negócios
+1. Vá para **Serviço de Campo > Painel > Pedidos**
+1. Crie ou selecione um pedido
+1. Insira detalhes relevantes para o pedido
+1. Processe a ordem em cada estágio, conforme definido pelos requisitos de negócios
