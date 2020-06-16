@@ -19,7 +19,7 @@ Para configurar este módulo, você precisa:
 Para usar este módulo, você precisa:
 
 1. Solicitações de manutenção relacionadas a um equipamento FSM criarão um pedido FSM
-2. Vá para Serviço de campo
+2. Vá para **Serviço de Campo**
 3. Crie ou selecione um pedido FSM e selecione o tipo Manutenção.
 4. Selecione a equipe de manutenção, o equipamento e o local
 5. Ao salvar, uma solicitação de manutenção será criada com as informações do pedido FSM.
