@@ -1,4 +1,4 @@
-# Configuração
+## Configuração
 
 O módulo básico do Field Service pode ser usado com configuração inicial mínima. Ele também permite muitos recursos avançados, que exigem uma configuração mais profunda.
 
