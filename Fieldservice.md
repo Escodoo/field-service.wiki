@@ -15,7 +15,7 @@ O estágio de um pedido é usado para monitorar seu progresso. Os estágios pode
 Você precisa adicionar a menção de atributo abaixo com a tag <timeline> como elemento base.
 
 * cores (opcional): permite definir determinadas cores específicas se a condição expressa (sintaxe JS) for atendida.
-* custom_color (opcional): permite definir cores personalizadas para fsm.stages exemplo custom_color = "true". E há uma pequena condição a seguir para implementar isso como. Defina qualquer condição de cor de um estágio como colors = "# ffffff: stage_id == 'New';"
+* custom_color (opcional): permite definir cores personalizadas para fsm.stages exemplo custom_color = "true". E há uma pequena condição a seguir para implementar isso como. Defina qualquer condição de cor de um estágio como colors="# ffffff:stage_id=='New';"
 
 ### Áreas de serviço de campo
 Você pode gerenciar áreas ou locais designados para os funcionários, vendedores e outros recursos do serviço de campo. Por exemplo, os vendedores podem atender a um território específico. Pode haver vários territórios atendidos por um único local da filial. Múltiplas filiais são gerenciadas dentro de um distrito e esses distritos são gerenciados em uma região abrangente.
