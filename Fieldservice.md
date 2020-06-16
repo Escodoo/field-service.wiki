@@ -5,7 +5,7 @@ O módulo básico do Field Service pode ser usado com configuração inicial mí
 ### Etapas da ordem
 O estágio de um pedido é usado para monitorar seu progresso. Os estágios podem ser configurados com base nas necessidades comerciais específicas da sua empresa. Um conjunto básico de estágios de pedidos vem pré-configurado para uso.
 
-1. Vá para Serviço de campo> Configuração> Estágios
+1. Vá para **Serviço de Campo > Configuração > Estágios**
 2. Criar ou editar um estágio
 3. Defina o nome do palco.
 4. Defina a ordem da sequência para o palco.
@@ -22,7 +22,7 @@ Você pode gerenciar áreas ou locais designados para os funcionários, vendedor
 
 #### Configurar um território
 
-1. Vá para Serviço de campo> Configuração> Locais> Territórios
+1. Vá para **Serviço de Campo > Configuração > Locais > Territórios**
 2. Crie ou selecione um território
 3. Defina o nome e a descrição do território
 4. Selecione ou crie um ramo ao qual este território atende
@@ -31,26 +31,26 @@ Você pode gerenciar áreas ou locais designados para os funcionários, vendedor
 
 #### Configurar filiais, distritos e regiões
 
-Se sua empresa exigir, defina suas filiais, distritos e regiões. Eles são encontrados em Serviço de Campo > Configuração > Locais
+Se sua empresa exigir, defina suas filiais, distritos e regiões. Eles são encontrados em **Serviço de Campo > Configuração > Locais**
 
 ### Configurações avançadas
 
 Recursos adicionais, automações e recursos do GeoEngine podem ser ativados no painel Configurações gerais do Field Service.
 
-1. Vá para Serviço de Campo > Configuração > Configurações
+1. Vá para **Serviço de Campo > Configuração > Configurações**
 2. Ativar opções adicionais
 3. Configurar novas opções
 
 #### Gerenciar equipes
 As equipes podem ser usadas para organizar o processamento de ordens de serviço de campo em grupos. Equipes diferentes podem ter fluxos de trabalho diferentes que uma ordem de serviço de campo precisa seguir.
 
-1. Vá para Serviço de Campo > Configuração > Trabalhadores > Equipes
+1. Vá para **Serviço de Campo > Configuração > Trabalhadores > Equipes**
 2. Crie ou selecione uma equipe
 3. Defina o nome da equipe, descrição e sequência
 
 Agora você pode definir estágios personalizados para cada equipe de processamento de pedidos.
 
-1. Vá para Serviço de Campo > Configuração > Estágios
+1. Vá para **Serviço de Campo > Configuração > Estágios**
 2. Criar ou editar um estágio
 3. Selecione as equipes para as quais esta etapa deve ser usada
 
@@ -58,7 +58,7 @@ Agora você pode definir estágios personalizados para cada equipe de processame
 
 As categorias são usadas para agrupar trabalhadores e o tipo de pedidos que um trabalhador pode fazer.
 
-1. Vá para Serviço de campo> Configuração> Trabalhadores> Categorias
+1. Vá para **Serviço de Campo > Configuração > Trabalhadores > Categorias**
 2. Crie ou selecione uma categoria
 3. Defina o nome e a descrição da categoria
 4. Além disso, você pode selecionar uma categoria pai, se necessário
@@ -67,7 +67,7 @@ As categorias são usadas para agrupar trabalhadores e o tipo de pedidos que um 
 
 Tags podem ser usadas para filtrar e relatar pedidos de serviço de campo
 
-1. Vá para Serviço de campo> Configuração> Pedidos> Tags
+1. Vá para **Serviço de Campo > Configuração > Pedidos > Tags**
 2. Crie ou selecione uma tag
 3. Defina o nome da tag
 4. Definir um índice de cores para a tag
@@ -76,7 +76,7 @@ Tags podem ser usadas para filtrar e relatar pedidos de serviço de campo
 
 Modelos de pedidos permitem criar modelos padrão para seus pedidos.
 
-1. Vá para Serviço de campo> Dados mestre> Modelos
+1. Vá para **Serviço de Campo > Dados Mestre > Modelos**
 2. Crie ou selecione um modelo
 3. Defina o nome
 4. Defina as instruções de pedido padrão
@@ -86,19 +86,21 @@ Modelos de pedidos permitem criar modelos padrão para seus pedidos.
 Para usar este módulo, você precisa:
 
 ### Adicionar locais de serviço de campo
+
 Locais são os locais específicos em que uma ordem de serviço de campo é executada.
 
-1. Vá para Serviço de Campo > Dados Mestre > Locais
+1. Vá para **Serviço de Campo > Dados Mestre > Locais**
 2. Crie um local
 
 ### Adicionar trabalhadores de serviço de campo
 
 Trabalhadores são as pessoas responsáveis ​​por executar uma ordem de serviço de campo. Esses trabalhadores podem ser subcontratados ou funcionários da própria empresa.
 
-1. Vá para Serviço de campo> Dados mestre> Trabalhadores
+1. Vá para **Serviço de Campo > Dados Mestre > Trabalhadores**
 2. Crie um trabalhador
 
 ### Processar Ordens
+
 Depois de estabelecer seus dados, você pode começar a processar ordens de serviço de campo.
 
 1. Vá para **Serviço de Campo > Painel > Pedidos**
