@@ -54,7 +54,8 @@ Agora você pode definir estágios personalizados para cada equipe de processame
 2. Criar ou editar um estágio
 3. Selecione as equipes para as quais esta etapa deve ser usada
 
-####Gerenciar categorias
+#### Gerenciar categorias
+
 As categorias são usadas para agrupar trabalhadores e o tipo de pedidos que um trabalhador pode fazer.
 
 1. Vá para Serviço de campo> Configuração> Trabalhadores> Categorias
@@ -63,6 +64,7 @@ As categorias são usadas para agrupar trabalhadores e o tipo de pedidos que um 
 4. Além disso, você pode selecionar uma categoria pai, se necessário
 
 #### Gerenciar tags
+
 Tags podem ser usadas para filtrar e relatar pedidos de serviço de campo
 
 1. Vá para Serviço de campo> Configuração> Pedidos> Tags
@@ -71,6 +73,7 @@ Tags podem ser usadas para filtrar e relatar pedidos de serviço de campo
 4. Definir um índice de cores para a tag
 
 #### Gerenciar modelos de pedidos
+
 Modelos de pedidos permitem criar modelos padrão para seus pedidos.
 
 1. Vá para Serviço de campo> Dados mestre> Modelos
